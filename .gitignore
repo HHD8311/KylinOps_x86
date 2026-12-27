@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PyInstaller 构建产物
+build/
+dist/
+*.spec
+麒麟运管
+麒麟运管-x86_64
+麒麟运管-aarch64
+
+# 备份与临时文件
+*.tar.gz
+*.zip
+*.bak
+*.log
